@@ -1,0 +1,5 @@
+-- Table jenis_bantuan
+CREATE TABLE IF NOT EXISTS jenis_bantuan (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nama VARCHAR(100) NOT NULL UNIQUE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
